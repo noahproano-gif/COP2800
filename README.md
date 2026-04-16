@@ -4,11 +4,11 @@ I prompted Gemini to make a this game then modify it with at least 10 follow up 
 Follow up Prompts
 1 - If player guess is close to answer, program says "Warmer".
 2 - If player guess is far from answer, program says "Colder".
-3 - Give the player the option to choose a different mode every time the game restarts. 
-4 - If the player decides to exit or quit during the game, make the program ask "Are you sure?".
+3 - Give the player the option to exit during the game. 
+4 - Give the player the option to play again after exiting.
 5 - If the player chooses the easy game mode, make the hints easy.
-6 - If the player chooses the normal game mode, make the hints normal.
-7 - If the player chooses the hard game mode, make the hints hard.
-8 - If he guesses a number below 1, tell them they can't do that.
-9 - If player guesses a number higher than the number limit in the selected game mode, tell them they can't do that.
-10 - If the player wins the game before using up all the hints, make the program complement him.
+6 - If the player chooses the hard game mode, make the hints hard.
+7 - If the player chooses the normal game mode, make the hints normal.
+8 - If he guesses a number below 1, the program tells them they can't do that.
+9 - If player guesses a number higher than the number limit in the selected game mode, the program tells them they can't do that.
+10 - If the player tries to get a hint after using up all of them, the program tells them to stop asking for hints.
